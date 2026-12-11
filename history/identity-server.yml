@@ -1,7 +1,7 @@
 url: https://login.catacloud.com/.well-known/openid-configuration
-status: up
-code: 200
-responseTime: 550
-lastUpdated: 2026-12-10T23:07:47.032Z
+status: down
+code: 504
+responseTime: 10628
+lastUpdated: 2026-12-11T14:25:31.543Z
 startTime: 2021-12-08T20:17:21.000Z
 generator: Upptime <https://github.com/upptime/upptime>
