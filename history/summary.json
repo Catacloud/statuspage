@@ -26,16 +26,16 @@
     "url": "https://app.catacloud.com",
     "icon": "https://icons.duckduckgo.com/ip3/app.catacloud.com.ico",
     "slug": "web-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "98.97%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "99.07%",
+    "uptimeWeek": "98.91%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "99.97%",
     "time": 139,
-    "timeDay": 140,
-    "timeWeek": 149,
-    "timeMonth": 176,
+    "timeDay": 164,
+    "timeWeek": 153,
+    "timeMonth": 177,
     "timeYear": 145,
     "dailyMinutesDown": {
       "2026-12-22": 28,
@@ -49,7 +49,7 @@
       "2026-12-30": 17,
       "2026-12-31": 21,
       "2027-01-01": 7,
-      "2027-01-02": 1
+      "2027-01-02": 7
     }
   },
   {
@@ -57,16 +57,16 @@
     "url": "https://login.catacloud.com/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/login.catacloud.com.ico",
     "slug": "identity-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.55%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "98.99%",
-    "uptimeMonth": "99.59%",
+    "uptimeDay": "99.10%",
+    "uptimeWeek": "98.93%",
+    "uptimeMonth": "99.58%",
     "uptimeYear": "99.92%",
     "time": 494,
     "timeDay": 448,
-    "timeWeek": 398,
-    "timeMonth": 549,
+    "timeWeek": 400,
+    "timeMonth": 548,
     "timeYear": 490,
     "dailyMinutesDown": {
       "2026-06-06": 128,
@@ -85,7 +85,7 @@
       "2026-12-30": 17,
       "2026-12-31": 21,
       "2027-01-01": 7,
-      "2027-01-02": 0
+      "2027-01-02": 6
     }
   },
   {
@@ -93,16 +93,16 @@
     "url": "https://api.catacloud.com",
     "icon": "https://icons.duckduckgo.com/ip3/api.catacloud.com.ico",
     "slug": "graph-ql-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.01%",
-    "uptimeMonth": "99.61%",
+    "uptimeDay": "99.12%",
+    "uptimeWeek": "98.95%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "99.93%",
     "time": 471,
-    "timeDay": 445,
-    "timeWeek": 403,
-    "timeMonth": 421,
+    "timeDay": 451,
+    "timeWeek": 405,
+    "timeMonth": 422,
     "timeYear": 466,
     "dailyMinutesDown": {
       "2026-06-06": 118,
@@ -120,7 +120,7 @@
       "2026-12-30": 16,
       "2026-12-31": 20,
       "2027-01-01": 6,
-      "2027-01-02": 0
+      "2027-01-02": 6
     }
   }
 ]
