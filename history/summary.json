@@ -26,16 +26,16 @@
     "url": "https://app.catacloud.com",
     "icon": "https://icons.duckduckgo.com/ip3/app.catacloud.com.ico",
     "slug": "web-app",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "99.53%",
+    "uptimeDay": "99.49%",
     "uptimeWeek": "98.97%",
     "uptimeMonth": "99.62%",
     "uptimeYear": "99.97%",
     "time": 139,
-    "timeDay": 172,
-    "timeWeek": 153,
-    "timeMonth": 178,
+    "timeDay": 140,
+    "timeWeek": 149,
+    "timeMonth": 176,
     "timeYear": 145,
     "dailyMinutesDown": {
       "2026-12-22": 28,
@@ -48,7 +48,8 @@
       "2026-12-29": 25,
       "2026-12-30": 17,
       "2026-12-31": 21,
-      "2027-01-01": 7
+      "2027-01-01": 7,
+      "2027-01-02": 1
     }
   },
   {
@@ -56,16 +57,16 @@
     "url": "https://login.catacloud.com/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/login.catacloud.com.ico",
     "slug": "identity-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.55%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.00%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "98.99%",
     "uptimeMonth": "99.59%",
     "uptimeYear": "99.92%",
     "time": 494,
-    "timeDay": 474,
-    "timeWeek": 400,
-    "timeMonth": 552,
+    "timeDay": 448,
+    "timeWeek": 398,
+    "timeMonth": 549,
     "timeYear": 490,
     "dailyMinutesDown": {
       "2026-06-06": 128,
@@ -83,7 +84,8 @@
       "2026-12-29": 23,
       "2026-12-30": 17,
       "2026-12-31": 21,
-      "2027-01-01": 7
+      "2027-01-01": 7,
+      "2027-01-02": 0
     }
   },
   {
@@ -91,17 +93,17 @@
     "url": "https://api.catacloud.com",
     "icon": "https://icons.duckduckgo.com/ip3/api.catacloud.com.ico",
     "slug": "graph-ql-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.56%",
-    "uptimeWeek": "99.02%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.01%",
+    "uptimeMonth": "99.61%",
     "uptimeYear": "99.93%",
     "time": 471,
-    "timeDay": 484,
-    "timeWeek": 405,
-    "timeMonth": 422,
-    "timeYear": 467,
+    "timeDay": 445,
+    "timeWeek": 403,
+    "timeMonth": 421,
+    "timeYear": 466,
     "dailyMinutesDown": {
       "2026-06-06": 118,
       "2026-08-02": 16,
@@ -117,7 +119,8 @@
       "2026-12-29": 23,
       "2026-12-30": 16,
       "2026-12-31": 20,
-      "2027-01-01": 6
+      "2027-01-01": 6,
+      "2027-01-02": 0
     }
   }
 ]
